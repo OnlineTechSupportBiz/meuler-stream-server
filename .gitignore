@@ -1,0 +1,9 @@
+# MIT License
+# Copyright (c) 2026 Online Tech Support LLC
+.venv/
+__pycache__/
+data/
+*.pyc
+chromium/
+chrome-win/
+chrome-win*.zip
